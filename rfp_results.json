@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-11-27T19:50:24.798688",
+  "fetchedAt": "2026-11-28T18:41:01.175077",
   "dataSource": "rss",
   "rollingDays": 90,
   "dateRange": {
-    "from": "2026-08-29",
-    "to": "2026-11-27"
+    "from": "2026-08-30",
+    "to": "2026-11-28"
   },
-  "totalResults": 2343,
+  "totalResults": 2345,
   "results": [
     {
       "noticeId": "361bb683a99296",
@@ -35152,6 +35152,36 @@
       "relevanceScore": 0,
       "source": "Federal News Network",
       "summary": "A succession plan shows who might lead next. Leadership continuity makes sure the whole organization is ready to succeed after the change."
+    },
+    {
+      "noticeId": "3cec9f84763e81",
+      "title": "Hackers breach Air Force’s “Cloud One” computing environment",
+      "agency": "Government",
+      "type": "News Article",
+      "postedDate": "2026-11-27",
+      "deadline": "",
+      "naicsCode": "",
+      "link": "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/",
+      "matchedKeyword": "govtech",
+      "relevance": "Low",
+      "relevanceScore": 0,
+      "source": "Federal News Network",
+      "summary": "A breach in the widely used Cloud One environment led to some disruptions and has sparked concerns about hackers gaining access to sensitive military data."
+    },
+    {
+      "noticeId": "2998e3a9e755bc",
+      "title": "Federal Movers & Shakers | November 27, 2026",
+      "agency": "Government",
+      "type": "News Article",
+      "postedDate": "2026-11-27",
+      "deadline": "",
+      "naicsCode": "",
+      "link": "https://federalnewsnetwork.com/leadership-connect/2026/11/federal-movers-shakers-november-27/",
+      "matchedKeyword": "govtech",
+      "relevance": "Low",
+      "relevanceScore": 0,
+      "source": "Federal News Network",
+      "summary": "Tracking leadership changes across the federal government"
     }
   ]
 }
