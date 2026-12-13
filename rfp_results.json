@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-12T03:56:19.442816",
+  "fetchedAt": "2026-12-13T02:35:01.920584",
   "dataSource": "rss",
   "rollingDays": 90,
   "dateRange": {
-    "from": "2026-09-13",
-    "to": "2026-12-12"
+    "from": "2026-09-14",
+    "to": "2026-12-13"
   },
-  "totalResults": 2349,
+  "totalResults": 2351,
   "results": [
     {
       "noticeId": "361bb683a99296",
@@ -35227,6 +35227,36 @@
       "relevanceScore": 0,
       "source": "Federal News Network",
       "summary": "\"I have seen so many people who think they're not so aggressively invested, who actually have a ton of risk in their portfolio,\" said Thiago Glieger."
+    },
+    {
+      "noticeId": "87c3d0cb9ddcbf",
+      "title": "Philadelphia shifts tech strategy with in-house 311 redesign",
+      "agency": "Congress",
+      "type": "News Article",
+      "postedDate": "2026-12-11",
+      "deadline": "",
+      "naicsCode": "",
+      "link": "https://cities-today.com/philadelphia-shifts-tech-strategy-with-in-house-311-redesign/",
+      "matchedKeyword": "govtech",
+      "relevance": "Low",
+      "relevanceScore": 0,
+      "source": "Cities Today",
+      "summary": "Philadelphia is reducing its reliance on external technology providers by bringing the development... \n The post  Philadelphia shifts tech strategy with in-house 311 redesign  appeared first on  Cities Today ."
+    },
+    {
+      "noticeId": "69a6c582bda4d9",
+      "title": "Why cities should celebrate failed technology pilots",
+      "agency": "City Government",
+      "type": "News Article",
+      "postedDate": "2026-12-11",
+      "deadline": "",
+      "naicsCode": "",
+      "link": "https://cities-today.com/why-cities-should-celebrate-failed-technology-pilots/",
+      "matchedKeyword": "govtech",
+      "relevance": "Low",
+      "relevanceScore": 0,
+      "source": "Cities Today",
+      "summary": "In San Antonio, the city’s emerging tech team does not shy away from... \n The post  Why cities should celebrate failed technology pilots  appeared first on  Cities Today ."
     },
     {
       "noticeId": "f1ec6a72df233c",
